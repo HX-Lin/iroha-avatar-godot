@@ -1,0 +1,7 @@
+.godot/
+*.vrm
+*.vrm.import
+*.glb
+*.gltf
+*.png
+__pycache__/
